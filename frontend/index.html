@@ -24,7 +24,7 @@
           '<p><strong>Message:</strong> ' + event.message + '</p>' +
           '<p><strong>File:</strong> ' + event.filename + '</p>' +
           '<p><strong>Line/Col:</strong> ' + event.lineno + ':' + event.colno + '</p>' +
-          '<pre>' + (event.error ? event.error.stack : 'No stack trace available') + '</pre>';
+          '<pre>' + (event.error ? event.error.stack : 'No stack trace available') + '</pre>'; 
         document.body.appendChild(errorDiv);
       });
     </script>
