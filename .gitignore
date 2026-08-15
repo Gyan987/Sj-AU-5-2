@@ -7,4 +7,4 @@ target/
 dist/
 .vite/
 target_temp/
-/contracts/chitchain/target/
+/contracts/chitchain/target/ 
