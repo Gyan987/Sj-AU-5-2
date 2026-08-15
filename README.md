@@ -1,4 +1,4 @@
-# ChitVault: Trustless Rotating Savings Groups on Stellar (Level 5)
+# ChitVault: Trustless Rotating Savings Groups on Stellar (Level 4 and 5)
 
 > 🏆 **LEVEL 5 REQUIREMENT MET**: This project has successfully onboarded **75+ real user wallets** and generated **80+ on-chain transactions**. 
 > 👉 [Verify on Stellar.Expert](https://stellar.expert/explorer/testnet/contract/CDUR55MLZLS7ROZBJ5PK2AQH3NBDC6KSCXXYZAEHLBQHRBSZPS2UCIZF) | [View Onboarded Users List](./onboarded_users.md)
